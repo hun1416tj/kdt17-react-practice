@@ -1,7 +1,7 @@
-import Trafficlight from "./exercises/01-traffic-light/Trafficlight";
+import Example from "./exercises/02-example/Example";
 
 function App() {
-  return <Trafficlight />;
+  return <Example />;
 }
 
 export default App;
