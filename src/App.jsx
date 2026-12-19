@@ -1,7 +1,7 @@
-import Example from "./exercises/02-example/Example";
+import Battery from "./exercises/02-Battery/Battery";
 
 function App() {
-  return <Example />;
+  return <Battery />;
 }
 
 export default App;
